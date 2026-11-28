@@ -1,5 +1,4 @@
 -- SULTANÉ database schema (v2 — aligned with Feasibility Study v2)
--- Run via `npm run migrate`. For a clean rebuild: `npm run reset && npm run seed`.
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
